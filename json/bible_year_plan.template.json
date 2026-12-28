@@ -1,0 +1,12 @@
+{
+  "days": {
+    "1": {
+      "ot": "Sample Old Testament reading",
+      "nt": "Sample New Testament reading"
+    },
+    "2": {
+      "ot": "Sample reading",
+      "nt": "Sample reading"
+    }
+  }
+}

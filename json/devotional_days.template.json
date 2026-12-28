@@ -1,0 +1,25 @@
+{
+  "days": [
+    {
+      "day": 1,
+      "title": "Sample Entry Title",
+      "sections": [
+        {
+          "kind": "scripture",
+          "heading": "Scripture",
+          "paras": [
+            "Sample quotation",
+            "Sample reference"
+          ]
+        },
+        {
+          "kind": "word",
+          "heading": "Today's Word",
+          "paras": [
+            "Sample reflection paragraph."
+          ]
+        }
+      ]
+    }
+  ]
+}
